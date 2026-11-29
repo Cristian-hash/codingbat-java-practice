@@ -102,5 +102,33 @@ public class String3 {
         return respuesta;
     }
 
+    public int countTriple(String str) {
+        int tamanioPalabra = str.length();
+        int contador=0;
 
+        for( int i = 0 ; i < tamanioPalabra-2 ; i++) {
+            char letra = str.charAt(i);
+            if( str.charAt(i) == str.charAt(i+1) ){
+                if( str.charAt(i+1) == str.charAt(i+2) ){
+                    contador++;
+                }
+            }
+        }
+        return contador;
+    }
+
+    public int countTriple(String str) {
+        int tamanioPalabra = str.length();
+        int contador=0;
+
+        for( int i = 0 ; i < tamanioPalabra-2 ; i++) {
+            char letra = str.charAt(i);
+            if( str.charAt(i) == str.charAt(i+1) ){
+                if( str.charAt(i+1) == str.charAt(i+2) ){
+                    contador++;
+                }
+            }
+        }
+        return contador;
+    }
 }
