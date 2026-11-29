@@ -131,4 +131,15 @@ public class String3 {
         }
         return contador;
     }
+    public int sumDigits(String str) {
+        int tamanioStr = str.length();
+        int suma = 0;
+        for( int i = 0 ; i < tamanioStr ; i++ ){
+            if( Character.isDigit(str.charAt(i)) ){
+                suma = suma + Integer.parseInt(str.substring(i,i+1));
+            }
+        }
+        return suma;
+    }
+
 }
