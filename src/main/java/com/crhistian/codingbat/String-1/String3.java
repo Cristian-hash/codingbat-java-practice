@@ -142,4 +142,15 @@ public class String3 {
         return suma;
     }
 
+    public String sameEnds(String str) {
+
+        int tamanioStr = string.length();
+        int mitad = (int)Math.ceil(tamanioStr /2.0);
+
+        for(int i = 0 ;i<mitad ; i++){
+            char letra = str.charAt(i);
+            char letraFinal = str.charAt(i+mitad);
+        }
+    }
+
 }
