@@ -152,5 +152,23 @@ public class String3 {
             char letraFinal = str.charAt(i+mitad);
         }
     }
+    public String sameEnds(String str) {
 
+        int tamanioStr = str.length();
+        int mitad = (int)Math.floor(tamanioStr /2.0);
+        String respuesta ="";
+
+        for( int i = mitad ; i>=0 ; i--){
+            String fragInicial = str.substring(0,i);
+            String fragFinal   = str.substring(tamanioStr-i);
+
+            if( fragInicial.equals(fragFinal) ){
+                respuesta = respuesta+fragInicial;
+
+                break;
+            }
+
+        }
+        return respuesta;
+    }
 }
