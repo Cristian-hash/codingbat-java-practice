@@ -171,4 +171,24 @@ public class String3 {
         }
         return respuesta;
     }
+
+    public String mirrorEnds(String str) {
+        int tamanioStr = str.length();
+        String respuesta = "";
+
+        int i = 0;
+        while( i < tamanioStr ){
+            char letraIzq = str.charAt(i);
+            char letraDer = str.charAt(tamanioStr-i-1);
+            if( letraIzq==letraDer ){
+                respuesta = respuesta + letraIzq;
+            }else{
+                break;
+            }
+            i++;
+        }
+        return respuesta;
+    }
+
+
 }
