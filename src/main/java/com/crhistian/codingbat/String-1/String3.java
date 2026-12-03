@@ -190,5 +190,34 @@ public class String3 {
         return respuesta;
     }
 
+    public int maxBlock(String str) {
+        int tamanioStr = str.length();
+        int maximo = 0;
+        int count  = 1;
 
+        for ( int i = 0 ; i < tamanioStr-1 ; i++ ){
+            char letraIzq = str.charAt(i);
+            char letraDer = str.charAt(i+1);
+
+            if( letraIzq == letraDer ){
+                count++;
+            }else{
+
+                if(maximo>=count){
+                    maximo=maximo;
+                }else{
+                    maximo=count;
+                }
+                count=1;
+            }
+        }
+
+        if(tamanioStr==0 || maximo>=count){
+            maximo=maximo;
+        }else{
+            maximo=count;
+        }
+
+        return maximo;
+    }
 }
