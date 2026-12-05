@@ -268,5 +268,19 @@ public class String3 {
         return suma;
     }
 
+    public String notReplace(String str) {
+        int tamanioStr = str.length();
+
+        for(int i = 1 ; i<tamanioStr ; i++ ){
+            char primerCaracter = str.charAt(i);
+            char segundoCaracter= str.charAt(i+1);
+            char previoCaracter = str.charAt(i-1);
+
+            if( primerCaracter =='i' && segundoCaracter == 's' && !Character.isLetter(previoCaracter) ){
+                reemplace (is,is not)
+            }
+
+        }
+    }
 
 }
