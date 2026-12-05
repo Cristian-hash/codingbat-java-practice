@@ -242,4 +242,31 @@ public class String3 {
         return suma;
     }
 
+    public int sumNumbers(String str) {
+        int tamanioStr = str.length();
+        int numero;
+
+        String numerosEnLetras="";
+        int suma = 0;
+
+        for( int i = 0 ; i < tamanioStr ; i++ ){
+            if( Character.isDigit(str.charAt(i)) ){
+                numerosEnLetras = numerosEnLetras + str.charAt(i);
+            }else{
+                if( !numerosEnLetras.isEmpty() ){
+                    numero = Integer.parseInt( numerosEnLetras );
+                    suma = suma+numero;
+                    numerosEnLetras="";
+                }
+            }
+        }
+
+        if( !numerosEnLetras.isEmpty() ){
+            numero = Integer.parseInt( numerosEnLetras );
+            suma = suma+numero;
+        }
+        return suma;
+    }
+
+
 }
