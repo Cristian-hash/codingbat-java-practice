@@ -270,17 +270,26 @@ public class String3 {
 
     public String notReplace(String str) {
         int tamanioStr = str.length();
+        String respuesta="";
 
-        for(int i = 1 ; i<tamanioStr ; i++ ){
+
+        for(int i = 0 ; i < tamanioStr ; i++ ){
             char primerCaracter = str.charAt(i);
-            char segundoCaracter= str.charAt(i+1);
-            char previoCaracter = str.charAt(i-1);
 
-            if( primerCaracter =='i' && segundoCaracter == 's' && !Character.isLetter(previoCaracter) ){
-                reemplace (is,is not)
+
+            if(
+                    primerCaracter =='i'
+                            && ( i + 1 < tamanioStr && str.charAt(i+1) == 's')
+                            && ( i == 0                || !Character.isLetter(str.charAt(i - 1)) )
+                            && ( i + 2 == str.length() || !Character.isLetter(str.charAt(i + 2)) )
+            ){
+                respuesta = respuesta +"is not";
+                i++;
+            }else{
+                respuesta = respuesta + str.charAt(i);
             }
-
         }
+        return respuesta;
     }
 
 }
