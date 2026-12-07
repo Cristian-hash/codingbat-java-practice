@@ -272,11 +272,8 @@ public class String3 {
         int tamanioStr = str.length();
         String respuesta="";
 
-
         for(int i = 0 ; i < tamanioStr ; i++ ){
             char primerCaracter = str.charAt(i);
-
-
             if(
                     primerCaracter =='i'
                             && ( i + 1 < tamanioStr && str.charAt(i+1) == 's')
@@ -291,5 +288,4 @@ public class String3 {
         }
         return respuesta;
     }
-
 }
