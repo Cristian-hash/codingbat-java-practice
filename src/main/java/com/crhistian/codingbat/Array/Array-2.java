@@ -41,6 +41,52 @@ public int bigDiff(int[] nums) {
     resultado = mayor-menor;
 
     return resultado;
+
+    public int centeredAverage(int[] nums) {
+        int tamanioNums = nums.length;
+        int mayor = 0;
+        int menor = nums[0];
+
+        //1-descubriendo al mayor y menor
+        for( int i = 0 ;  i < tamanioNums; i++ ){
+            mayor = Math.max(mayor,nums[i]);
+            menor = Math.min(menor,nums[i]);
+        }
+        //2 contando las veces del menor y mayor
+        int contadorMenor = 0;
+        for(int i = 0 ;  i < tamanioNums; i++){
+            if( menor == nums[i]  ){
+                contadorMenor++;
+            }
+        }
+        int contadorMayor = 0;
+        for(int i = 0 ;  i < tamanioNums; i++){
+            if( mayor == nums[i]  ){
+                contadorMayor++;
+            }
+        }
+        //3 sumatoria de todos ,menos de los mayores y menores
+        int sumaPrevia=0;
+        for( int i = 0 ; i< tamanioNums ; i++ ){
+            if( nums[i] != mayor && nums[i] != menor ){
+                sumaPrevia = sumaPrevia + nums[i];
+            }
+        }
+
+
+
+        //4 agregamos los mayores y los minimos a excepcion de 1 repeticion
+        int resultado=0;
+        if(mayor!=menor){
+            resultado = (sumaPrevia+((contadorMenor-1)*menor)+((contadorMayor-1)*mayor))/(tamanioNums-2);
+        }else{
+            resultado=mayor;
+        }
+
+
+        return resultado;
+    }
+
 }
 
 
