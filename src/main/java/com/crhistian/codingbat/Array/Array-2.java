@@ -139,6 +139,21 @@ public int bigDiff(int[] nums) {
         return resultado;
     }
 
+    public boolean has22(int[] nums) {
+        int tamanioNums = nums.length;
+        boolean respuesta=false;
+        for( int i = 0 ; i < tamanioNums-1 ; i++ ){
+            if(nums[i]==2){
+                if(nums[i+1]==2){
+                    respuesta = true;
+                    break;
+                }
+            }else{
+                respuesta=false;
+            }
+        }
+        return respuesta;
+    }
 
 }
 
