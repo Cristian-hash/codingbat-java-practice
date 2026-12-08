@@ -101,6 +101,28 @@ public int bigDiff(int[] nums) {
 
         return resultado;
     }
+
+    public int sum67(int[] nums) {
+
+        int tamanioNums = nums.length;
+        int resultado = 0;
+        boolean banderaLevantada=false;
+        for( int i = 0 ; i < tamanioNums ; i++ ){
+
+            if( banderaLevantada == false && nums[i] != 6 ){
+                resultado = resultado + nums[i];
+            } else {
+                i++;
+                banderaLevantada = true;
+            }
+
+
+
+        }
+
+        return resultado;
+    }
+
 }
 
 
