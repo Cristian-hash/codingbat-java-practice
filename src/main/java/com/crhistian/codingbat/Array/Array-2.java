@@ -87,6 +87,20 @@ public int bigDiff(int[] nums) {
         return resultado;
     }
 
+    public int sum13(int[] nums) {
+        int tamanioNums = nums.length;
+        int resultado = 0 ;
+
+        for( int i = 0 ; i < tamanioNums ; i++){
+            if( nums[i] < 13){
+                resultado  = resultado + nums[i];
+            }else if( nums[i] == 13 ){
+                i++;
+            }
+        }
+
+        return resultado;
+    }
 }
 
 
