@@ -219,5 +219,20 @@ public int bigDiff(int[] nums) {
         return resultado;
     }
 
+    public boolean only14(int[] nums) {
+        int tamanioNums =nums.length;
+        boolean respuesta=true;
+        boolean valorUnitario=false;
+        for( int i = 0 ; i < tamanioNums ; i++ ){
+            if(nums[i]==1 || nums[i]==4 ){
+                valorUnitario = true;
+                respuesta = respuesta && valorUnitario;
+            }else{
+                respuesta = false;
+            }
+        }
+        return respuesta;
+    }
+
 
 }
