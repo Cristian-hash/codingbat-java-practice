@@ -167,4 +167,25 @@ public int bigDiff(int[] nums) {
 
         return respuesta;
     }
+
+    public boolean sum28(int[] nums) {
+        int tamanioNums = nums.length;
+        int suma =0;
+        boolean resultado = false;
+
+        for( int  i = 0; i < tamanioNums ; i++ ){
+            if(nums[i]==2){
+                suma = suma+nums[i];
+            }
+        }
+
+        if(suma==8){
+            resultado = true;
+        }else{
+            resultado = false;
+        }
+        return resultado;
+    }
+
+
 }
