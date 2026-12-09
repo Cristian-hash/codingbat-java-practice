@@ -155,22 +155,16 @@ public int bigDiff(int[] nums) {
         return respuesta;
     }
 
-}
+    public boolean lucky13(int[] nums) {
+        int tamanioNums=nums.length;
+        boolean respuesta = true;
 
+        for( int i = 0 ; i < tamanioNums ; i++ ){
+            if(nums[i]==1 || nums[i]==3 ){
+                respuesta= false;
+            }
+        }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        return respuesta;
+    }
 }
