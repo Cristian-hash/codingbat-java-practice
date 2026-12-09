@@ -187,5 +187,26 @@ public int bigDiff(int[] nums) {
         return resultado;
     }
 
+    public boolean more14(int[] nums) {
+        int tamanioNums = nums.length;
+        int contadorUnos = 0;
+        int contadorCuatros = 0;
+        boolean resultado = false;
 
+        for( int i = 0; i < tamanioNums ; i++ ){
+            if(nums[i]==1){
+                contadorUnos++;
+            }else if(nums[i]==4){
+                contadorCuatros++;
+            }
+        }
+
+        if(contadorUnos > contadorCuatros){
+            resultado= true;
+        }else{
+            resultado=false;
+        }
+
+        return resultado;
+    }
 }
