@@ -268,6 +268,26 @@ public int bigDiff(int[] nums) {
         return respuesta;
     }
 
+    public boolean isEverywhere(int[] nums, int val) {
+        int  tamanioNums = nums.length;
+        boolean respuesta = true;
+        boolean banderaLevantada=false;
+
+        for(int  i = 0 ; i < tamanioNums-1 ; i++ ){
+            //analisis de par
+            if(nums[i]==val || nums[i+1]==val){
+                banderaLevantada=true;
+                respuesta = respuesta && banderaLevantada;
+            }else{
+                banderaLevantada=false;
+                respuesta = false;
+            }
+
+        }
+
+        return respuesta;
+    }
+
 
 
 
