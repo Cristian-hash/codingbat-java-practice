@@ -242,6 +242,31 @@ public int bigDiff(int[] nums) {
         return resultado;
     }
 
+    public boolean no14(int[] nums) {
+        int tamanioNums = nums.length;
+        boolean banderaAzul = false;
+        boolean banderaAmarilla = false;
+        boolean respuesta = true;
+
+        //encontrar un uno
+        for( int i = 0 ; i < tamanioNums ; i++ ){
+            if(nums[i]==1){
+                banderaAzul = true;
+            }
+        }
+
+        for( int i = 0 ; i < tamanioNums ; i++ ){
+            if(nums[i]==4){
+                banderaAmarilla = true;
+            }
+        }
+
+        if( (banderaAzul==true) && (banderaAmarilla==true) ){
+            respuesta = false;
+        }
+
+        return respuesta;
+    }
 
 
 
