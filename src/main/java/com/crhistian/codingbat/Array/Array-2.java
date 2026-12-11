@@ -288,8 +288,37 @@ public int bigDiff(int[] nums) {
         return respuesta;
     }
 
+    public boolean either24(int[] nums) {
+        int tamanioNums = nums.length;
+        boolean banderaLevantada = false;
 
+        boolean parCuatros = false;
+        boolean parDos     = false;
 
+        boolean respuesta = false;
 
+        //Si hay par de 4's juntos
+        for( int i = 0 ; i < tamanioNums-1 ; i++ ){
+            if(nums[i] == 4 && nums[i+1] == 4  ){
+                parCuatros = true;
+            }
+        }
 
+        //Si hay par de 2's juntos
+        for( int i = 0 ; i < tamanioNums-1 ; i++ ){
+            if(nums[i] == 2 && nums[i+1] == 2  ){
+                parDos = true;
+            }
+        }
+
+        if( ! (( parCuatros == true && parDos == false ) ||
+                ( parCuatros == false && parDos == true ))  ){
+            respuesta=false;
+        }else if( (parDos == true) && (parCuatros == true) ){
+            respuesta = true;
+        }else {
+            respuesta = true;
+        }
+        return respuesta;
+    }
 }
