@@ -321,4 +321,22 @@ public int bigDiff(int[] nums) {
         }
         return respuesta;
     }
+
+    public int matchUp(int[] nums1, int[] nums2) {
+        int tamanioArreglos = nums1.length;
+        int count =0;
+
+        for (int i = 0 ; i < tamanioArreglos ;i++){
+            if(Math.abs(nums1[i]-nums2[i])==1||Math.abs(nums1[i]-nums2[i])==2){
+                count++;
+            }
+            else{
+                count = count + 0;
+            }
+        }
+
+        return count;
+    }
+
+
 }
