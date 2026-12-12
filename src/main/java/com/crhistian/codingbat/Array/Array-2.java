@@ -337,6 +337,21 @@ public int bigDiff(int[] nums) {
 
         return count;
     }
+    public boolean has77(int[] nums) {
+        int tamanioNums = nums.length;
+        boolean banderaLevantada = false;
+        boolean respuesta =false;
 
+        int i = 0;
+        while( i < tamanioNums-1 ){
+            if( nums[i] == 7 ){
+                if( nums[i+1] == 7 ||  ( i+2<tamanioNums && nums[i+2] == 7) ){
+                    respuesta = true;
+                }
+            }
+            i++;
+        }
+        return respuesta;
+    }
 
 }
