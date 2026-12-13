@@ -377,5 +377,23 @@ public int bigDiff(int[] nums) {
         return respuesta;
     }
 
+    public boolean has12(int[] nums) {
+        int tamanioNums = nums.length;
+        boolean respuesta =false;
 
+        int i = 0;
+        while( i < tamanioNums-1 ){
+            if( nums[i] == 1 ){
+                int j = i + 1;
+                while(j < tamanioNums) {
+                    if( nums[j] == 2 ){
+                        respuesta =true;
+                    }
+                    j++;
+                }
+            }
+            i++;
+        }
+        return respuesta;
+    }
 }
