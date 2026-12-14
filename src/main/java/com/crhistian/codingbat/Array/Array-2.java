@@ -396,4 +396,22 @@ public int bigDiff(int[] nums) {
         }
         return respuesta;
     }
+    public boolean modThree(int[] nums) {
+        int tamanioNums = nums.length;
+        //1ro
+        int pivote;
+        int count = 0;
+        //situacion par
+        int i = 0;
+        while(i < tamanioNums){
+            pivote = nums[i];
+            if( (nums[i]-pivote)/pivote==0 ||
+                    (nums[i]-pivote)/pivote==1 ||
+                    (nums[i]-pivote)/pivote==2 ||
+            ){
+                count = count+1;
+            }
+            i++;
+        }
+    }
 }
