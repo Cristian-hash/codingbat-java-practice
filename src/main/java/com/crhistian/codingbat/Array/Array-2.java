@@ -414,4 +414,18 @@ public int bigDiff(int[] nums) {
             i++;
         }
     }
+
+    public boolean modThree(int[] nums) {
+        int tamanioNums = nums.length;
+        boolean respuesta=false;
+        //par
+        for( int i = 0 ; i < tamanioNums - 2 ; i++ ){
+            if( (nums[i]%2==0 &&nums[i+1]%2==0 &&nums[i+2]%2==0) || (nums[i]%2!=0 &&nums[i+1]%2!=0 &&nums[i+2]%2!=0) ){
+                respuesta = true;
+            }
+        }
+        return respuesta;
+    }
+
+
 }
