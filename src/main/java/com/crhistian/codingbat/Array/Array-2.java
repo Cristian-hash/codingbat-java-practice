@@ -427,5 +427,45 @@ public int bigDiff(int[] nums) {
         return respuesta;
     }
 
+    public boolean haveThree(int[] nums){
+        int tamanioNums = nums.length;
+        boolean parcial = false;
+        boolean resultado = false;
 
+        int apariciones = 0;
+
+        //1- recorrer verificar que los 3 este a lados de otros numeros
+        int i = 0;
+        while (i < (tamanioNums - 1)) {
+
+            if (nums[i] == 3) {
+                if (i == 0 || nums[i - 1] != 3 && nums[i + 1] != 3) {
+                    parcial = parcial || true;
+                } else {
+                    parcial = false;
+                }
+            }
+            i++;
+        }
+
+        //2- luego de verificar que los 3 estan alado de otros numeros
+        //contar la cantidad de 3 ,deben ser 3
+        if (parcial == true) {
+            for (int j = 0; j < tamanioNums; j++) {
+                if (nums[j] == 3) {
+                    apariciones++;
+                }
+            }
+        }
+
+
+        //3- retornar la respuesta final.
+        if (apariciones == 3) {
+            resultado = true;
+        } else {
+            resultado = false;
+        }
+
+        return resultado;
+    }
 }
