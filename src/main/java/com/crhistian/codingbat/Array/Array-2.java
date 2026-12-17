@@ -468,4 +468,28 @@ public int bigDiff(int[] nums) {
 
         return resultado;
     }
+
+    public boolean twoTwo(int[] nums) {
+        int tamanioNums = nums.length;
+        boolean resultado = true;
+
+        for( int i = 0 ; i< nums.length ; i++ ){
+            if( nums[i] == 2 ){
+                if( i == 0 ){
+                    if(nums.length==1){
+                        resultado = false;
+                    }
+                }else if( i == tamanioNums-1  ){
+                    if(nums[i-1] != 2){
+                        resultado = false;
+                    }
+                }else if( i > 0 && i < tamanioNums-1 ){
+                    if(nums[i-1] != 2 && nums[i+1] != 2){
+                        resultado = false;
+                    }
+                }
+            }
+        }
+        return resultado;
+    }
 }
