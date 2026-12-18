@@ -492,4 +492,18 @@ public int bigDiff(int[] nums) {
         }
         return resultado;
     }
+    public boolean sameEnds(int[] nums, int len) {
+        int tamanioNums = nums.length;
+        boolean respuesta = true;
+        boolean parcial = false;
+        for( int i = 0 ; i < len ;  i++ ){
+            if(nums[i] == nums[(tamanioNums-len)+i]){
+                parcial = true;
+            }else{
+                parcial = false;
+            }
+            respuesta = respuesta && parcial;
+        }
+        return respuesta ;
+    }
 }
