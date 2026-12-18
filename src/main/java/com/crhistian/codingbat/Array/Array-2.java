@@ -521,4 +521,13 @@ public int bigDiff(int[] nums) {
 
         return respuesta;
     }
+    public int[] fizzArray3(int start, int end) {
+        int tamanioRespuesta = end-start;
+        int [] arregloRespuesta = new int[tamanioRespuesta];
+        for(int i = 0 ; i < tamanioRespuesta ; i++ ){
+            arregloRespuesta[i] = start;
+            start = start+1;
+        }
+        return arregloRespuesta;
+    }
 }
