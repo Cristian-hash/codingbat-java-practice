@@ -506,4 +506,19 @@ public int bigDiff(int[] nums) {
         }
         return respuesta ;
     }
+
+    public boolean tripleUp(int[] nums) {
+        int tamanioNums=nums.length;
+        boolean respuesta = false;
+
+        int i = 0;
+        while( respuesta == false && i < tamanioNums-2 ){
+            if( nums[i]+1 == nums[i+1] && nums[i+1]+1== nums[i+2]){
+                respuesta =true;
+            }
+            i++;
+        }
+
+        return respuesta;
+    }
 }
