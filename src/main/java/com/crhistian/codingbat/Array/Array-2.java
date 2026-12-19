@@ -546,5 +546,24 @@ public int bigDiff(int[] nums) {
         return arregloRespuesta;
     }
 
+    public int[] tenRun(int[] nums) {
+        int arregloTamanio = nums.length;
+        int [] arregloRespuesta =new int[arregloTamanio];
+        int variableCambiante = 0;
 
+        for( int  i = 0 ; i < arregloTamanio ; i++ ){
+
+            if( ( nums[i] % 10 ) != 0 && (  variableCambiante == 0 )   ){
+                arregloRespuesta[i] = nums[i];
+            }
+            else if( ( nums[i] % 10 ) == 0   ){
+                variableCambiante = nums[i];
+                arregloRespuesta[i]=variableCambiante;
+            }else{
+                arregloRespuesta[i]=variableCambiante;
+            }
+        }
+
+        return arregloRespuesta;
+    }
 }
