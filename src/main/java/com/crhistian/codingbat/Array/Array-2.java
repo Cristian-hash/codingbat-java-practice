@@ -530,4 +530,21 @@ public int bigDiff(int[] nums) {
         }
         return arregloRespuesta;
     }
+
+    public int[] shiftLeft(int[] nums) {
+        int tamanioArreglo = nums.length;
+        int [] arregloRespuesta = new int[ tamanioArreglo ];
+
+        for ( int i = 0 ; i < tamanioArreglo ; i++ ){
+            int a =i+1;
+            if( i != tamanioArreglo-1 ){
+                arregloRespuesta[i] = nums[a];
+            }else{
+                arregloRespuesta[tamanioArreglo-1] = nums[0];
+            }
+        }
+        return arregloRespuesta;
+    }
+
+
 }
