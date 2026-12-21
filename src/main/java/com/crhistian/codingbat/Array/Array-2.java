@@ -591,5 +591,46 @@ public int bigDiff(int[] nums) {
 
         return arregloRespuesta;
     }
+    public int[] pre4(int[] nums) {
 
+        //1-Contador
+
+        int count = 0;
+        while( nums[count] != 4 ){
+            count++;
+        }
+        int[] arregloRespuesta = new int[count];
+
+
+        //2- contador
+        int i = 0;
+
+        while( nums[i] != 4 ){
+            arregloRespuesta[i]=nums[i];
+            i++;
+        }
+
+        return arregloRespuesta;
+    }
+
+    public int post4(int[] nums) {
+        // 1 identifico la posicion del ultimo 4
+        int tamanioArreglo = nums.length;
+
+        int i = tamanioArreglo;
+        int posicion;
+        while( i > 0 ){
+            if(nums[i]!=4){
+                posicion=i;
+                break;
+
+            }else{
+                i--;
+            }
+
+
+        }
+
+        return posicion;
+    }
 }
