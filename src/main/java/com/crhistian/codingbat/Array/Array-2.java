@@ -633,4 +633,36 @@ public int bigDiff(int[] nums) {
 
         return posicion;
     }
+
+    public int[] post4(int[] nums) {
+//!1ro identifico
+        int tamanioArreglo = nums.length;
+
+        int posUltCuatro = tamanioArreglo-1;
+        int respuesta=0;
+        int i = 0;
+
+        while(i <= tamanioArreglo - 1 ){
+
+            if( nums[posUltCuatro-i] == 4 ){
+                respuesta = posUltCuatro-i;
+                break;
+            }
+            i++;
+        }
+
+
+//2 desde esa posicion imprimir
+        int tamanioRespuesta = tamanioArreglo-respuesta-1;
+
+        int [] arregloRespuesta = new int[tamanioRespuesta];
+
+        for(int j = 0 ; j < tamanioRespuesta ;j++ ){
+            arregloRespuesta[j] = nums[respuesta+j+1] ;
+
+        }
+
+        return arregloRespuesta;
+    }
+
 }
