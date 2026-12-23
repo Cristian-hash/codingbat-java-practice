@@ -665,4 +665,33 @@ public int bigDiff(int[] nums) {
         return arregloRespuesta;
     }
 
+    public int[] notAlone(int[] nums, int val) {
+
+        int tamanioArreglo = nums.length;
+        int [] arregloRespuesta = new int [tamanioArreglo];
+
+        if (tamanioArreglo == 0) {
+            return arregloRespuesta;
+        }
+
+        arregloRespuesta[0]=nums[0];
+        arregloRespuesta[tamanioArreglo - 1]=nums[tamanioArreglo - 1];
+
+
+        for( int i = 1 ; i < tamanioArreglo - 1 ; i++){
+            if( nums[i] == val && (nums[i-1] != val) && (nums[i+1] != val) ){
+                int izq = nums[i-1];
+                int der = nums[i+1];
+                if (izq>der){
+                    nums[i] = izq;
+                }else{
+                    nums[i] = der;
+                }
+                arregloRespuesta[i] = nums[i];
+            }else{
+                arregloRespuesta[i] = nums[i];
+            }
+        }
+        return arregloRespuesta;
+    }
 }
