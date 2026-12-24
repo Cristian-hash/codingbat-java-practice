@@ -694,4 +694,31 @@ public int bigDiff(int[] nums) {
         }
         return arregloRespuesta;
     }
+
+    public int[] zeroFront(int[] nums) {
+        int tamanioNums = nums.length;
+        int cantidadZeros = 0;
+
+        int cantidadNumero = 0;
+        int numero=0;
+
+        for( int i = 0 ; i < tamanioNums ; i++ ){
+            if( nums[i] == 0 ){
+                cantidadZeros++;
+            }else{
+
+                numero = nums[i];
+                cantidadNumero++;
+            }
+        }
+
+        //Arreglo respuesta[]
+        int [] arregloRespuesta = new int [tamanioNums];
+
+        for( int j = cantidadZeros ; j< tamanioNums ; j++ ){
+            arregloRespuesta[j] = numero;
+        }
+
+        return arregloRespuesta;
+    }
 }
