@@ -762,4 +762,44 @@ public int bigDiff(int[] nums) {
         return arregloParcial;
     }
 
+    public int[] withoutTen(int[] nums) {
+        int tamanioNums = nums.length;
+        int cantidadDiez = 0;
+        int cantidadNumero = 0;
+        int numero=0;
+
+        //cambiando los 10 con ceros
+
+        for( int i = 0 ; i < tamanioNums ; i++ ){
+            if( nums[i] == 10 ){
+                nums[i] = 0;
+                cantidadDiez++;
+            }else{
+                cantidadNumero++;
+            }
+        }
+
+        // creando el nuevo arreglo
+
+        int [] arregloParcial = new int[tamanioNums];
+        for( int  k = 0 ; k< tamanioNums ; k++){
+            arregloParcial[k] = nums[k];
+        }
+
+        //Colocando en sus posiciones
+        int [] arregloRespuesta = new int [tamanioNums];
+
+        int l = 0;
+
+        for( int j =0 ; j< tamanioNums ; j++ ){
+
+            //si es diferente a 0.
+            if(arregloParcial[j]!=0){
+                //lo guardo en mi array
+                arregloRespuesta[l] = arregloParcial[j];
+                l++;
+            }
+        }
+        return arregloRespuesta;
+    }
 }
