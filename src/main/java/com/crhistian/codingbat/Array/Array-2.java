@@ -802,4 +802,35 @@ public int bigDiff(int[] nums) {
         }
         return arregloRespuesta;
     }
+
+    public int[] zeroMax(int[] nums) {
+        int tamanioArreglo = nums.length;
+        int [] arregloRespuesta = new int [tamanioArreglo];
+
+
+        for( int i = 0 ; i < tamanioArreglo -1 ; i++ ){
+
+            if( nums[i] == 0){
+                int mayor = nums[ i + 1];
+
+                //sacar al mayor
+                for(int  j = 1 ; i < tamanioArreglo-2 ; j++){
+                    if(nums[ i + 1 ] >= nums[ i + 2 ]){
+                        arregloRespuesta[ i ] = nums[ i + 1 ];
+                    }else{
+                        arregloRespuesta[ i ] = nums[ i + 2 ];
+                    }
+
+                }
+            }else{
+                arregloRespuesta[ i ] = nums [ i ];
+            }
+        }
+
+        return arregloRespuesta;
+
+    }
+
+
+
 }
