@@ -831,6 +831,82 @@ public int bigDiff(int[] nums) {
 
     }
 
+    public int[] zeroMax(int[] nums) {
+        int  tamanioArreglo = nums.length;
+        int[] arregloRespuesta = new int[tamanioArreglo];
+
+        for(int i = 0 ; i < tamanioArreglo ; i++){
+            if( nums[i] == 0 ){
+
+
+            }else{
+                arregloRespuesta[i] =nums[i];
+            }
+
+
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+  int tamanioArreglo = nums.length;
+  int [] arregloRespuesta = new int [tamanioArreglo];
+
+  // arreglo con solo impares y pares transformados en -1
+
+  int [] arregloImpares = new int [tamanioArreglo];
+
+  for( int k = 0; k < tamanioArreglo ; k++){
+    if( nums[k]!=0 && nums[k] % 2 == 0 ){
+      arregloImpares[k]= -1;
+    }else{
+      arregloImpares[k]= nums[k];
+    }
+  }
+
+
+
+  for( int i = 0 ; i < tamanioArreglo -1 ; i++ ){
+    if( arregloImpares[i] == 0){
+      int mayor = arregloImpares[ i + 1];
+
+      //sacar al mayor
+      for(int  j = i+1 ; j < tamanioArreglo-2 ; j++){
+        if(arregloImpares[ j ] >= arregloImpares[ j + 1]){
+          mayor = arregloImpares[ j  ];
+        }else{
+          mayor = arregloImpares[ j + 1];
+        }
+      }
+    }else{
+      arregloRespuesta[ i ] = nums [ i ];
+    }
+  }
+    return arregloRespuesta;
+
+
+*/
 
 
 }
