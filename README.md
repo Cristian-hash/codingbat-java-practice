@@ -23,8 +23,19 @@ This repository documents my original solutions, tests, problem-solving process,
 
 ## Progress
 
-- Exercises documented: 0
-- Weekly practice goal: 5 exercises
+- **CodingBat platform progress:** 216 exercises completed | 25 Star Java Code Badge
+- **Exercises migrated & documented in this repo:** 0
+- **Weekly practice goal:** 5 exercises
+
+![CodingBat Done Page](src/main/resources/codingbat.png)
+
+*Historical progress graphs showing syntax checks, partial passes, edge-case refinements, and final green solutions.*
+## How to Run Tests
+
+```bash 
+mvn test
+
+```
 
 ## Practice Platform
 
