@@ -850,7 +850,6 @@ public int bigDiff(int[] nums) {
         }
         return arregloRespuesta;
     }
-
     public int[] evenOdd(int[] nums) {
         int tamanioArreglo = nums.length;
         int cantidadPares = 0;
@@ -865,25 +864,24 @@ public int bigDiff(int[] nums) {
         }
 
         int [] pares = new int[cantidadPares];
+        int [] impares = new int[cantidadImpares];
 
-
+        int indicePar = 0 ;
         for( int i = 0 ; i < nums.length ; i++){
-            for( int j = 0 ; j < nums.length ; j++){
-                if( nums [j] % 2 == 0 ){
-                    pares[i] = nums[j];
-                    break;
-                }
+
+            if( nums [i] % 2 == 0 ){
+
+                pares[indicePar]=nums[i];
+                indicePar++;
             }
         }
 
-        int [] impares = new int[cantidadImpares];
+        int indiceImpar = 0 ;
+        for( int i = 0 ; i < nums.length ; i++ ){
 
-        for( int i = 0 ; i < nums.length ; i++){
-            for( int j = 0 ; j < nums.length ; j++){
-                if( nums [j] % 2 != 0 ){
-                    impares[i] = nums[j];
-                    break;
-                }
+            if( nums [i] % 2 != 0 ){
+                impares[indiceImpar]=nums[i];
+                indiceImpar++;
             }
         }
 
@@ -899,9 +897,6 @@ public int bigDiff(int[] nums) {
             todos[l] = impares[i];
             i++;
         }
-
-
         return todos;
     }
-
 }
