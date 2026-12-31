@@ -899,4 +899,31 @@ public int bigDiff(int[] nums) {
         }
         return todos;
     }
+
+    public String[] fizzBuzz(int start, int end) {
+        //PASO 1 - ARMAR EL ARREGLO DE ENTEROS
+        int tamanioArreglo = end - start;
+        int[] arregloEnteros = new int[tamanioArreglo];
+        //Llenando
+        for(int i = 0; i <tamanioArreglo ; i++){
+            arregloEnteros[i] = start ;
+            start++;
+        }
+        //PASO 2
+        String [] arregloRespuesta = new String [tamanioArreglo];
+        for(int j = 0 ; j < tamanioArreglo ; j++ ){
+            if( arregloEnteros[j] % 15 == 0){
+                arregloRespuesta[j] = "FizzBuzz";
+            }else if(arregloEnteros[j] % 3 == 0){
+                arregloRespuesta[j] = "Fizz";
+            }else if(arregloEnteros[j] % 5 == 0){
+                arregloRespuesta[j] = "Buzz";
+            }else{
+                arregloRespuesta[j] = arregloEnteros[j]+"";
+            }
+        }
+        return arregloRespuesta;
+    }
+
+
 }
